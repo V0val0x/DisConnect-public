@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sage Green palette -->
+    <color name="sage_green">#4A7C59</color>
+    <color name="sage_green_light">#72A682</color>
+    <color name="sage_green_dark">#2E6241</color>
+    <!-- Slate Gray -->
+    <color name="slate_gray">#52635F</color>
+    <!-- Neutrals -->
+    <color name="off_white">#F6FAF5</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

@@ -1,0 +1,26 @@
+# ── Build artifacts ───────────────────────────────────────────────────────────
+/build/
+app/build/
+**/build/
+
+# ── Gradle ────────────────────────────────────────────────────────────────────
+.gradle/
+local.properties
+
+# ── Signing & secrets ─────────────────────────────────────────────────────────
+keystore.properties
+*.jks
+*.keystore
+google-services.json
+
+# ── ML model binary (not distributed) ─────────────────────────────────────────
+*.tflite
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.DS_Store
+
+# ── Kotlin / Android Studio ───────────────────────────────────────────────────
+.kotlin/
+captures/

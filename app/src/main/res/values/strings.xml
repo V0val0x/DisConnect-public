@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DisConnect</string>
+    <string name="accessibility_service_description">
+        DisConnect monitors foreground apps and shows a protection overlay so children
+        cannot easily dismiss the app guard.
+    </string>
+</resources>

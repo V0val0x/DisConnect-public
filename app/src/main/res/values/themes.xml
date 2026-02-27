@@ -1,0 +1,12 @@
+<resources>
+    <!--
+        Activity window theme — Compose handles all UI.
+        Using AppCompat parent (always available) instead of MaterialComponents
+        to avoid AAPT linking issues with pure-Compose apps.
+    -->
+    <style name="Theme.DisConnect" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/off_white</item>
+    </style>
+</resources>
